@@ -3,7 +3,7 @@
 - Họ và tên: Vũ Quang Thái
 - MSSV: 2A202603545
 - Link repo: https://github.com/vuThai05/K5-L3A-Track3-Day18-VuQuangThai-2A202603545-MemorySystems4Agent. 
-- Commit nộp bài:
+- Commit nộp bài: 1658b4391797e54fa0e3773258fd5a2a122bc951
 
 Bản này minh họa phần bắt buộc và kết quả chạy trong môi trường hiện tại. Số liệu thay đổi khi sửa thiết kế hoặc cấu hình; không thay thế kết quả tự chạy của người học.
 
